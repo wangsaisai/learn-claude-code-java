@@ -1,0 +1,19 @@
+# Maven
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Environment / secrets
+src/main/resources/env.properties
+
+# Agent runtime data
+.tasks/
+.team/
+.feisuan/
+.worktrees/
+work/
+
+# claude
+.claude
